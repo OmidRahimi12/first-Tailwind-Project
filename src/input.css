@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #073b24;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-[90%] max-w-6xl;
+  }
+
+  .nav-link {
+    @apply font-semibold text-white transition duration-300 hover:text-gold;
+  }
+
+  .nav-link.active {
+    @apply text-gold;
+  }
+
+  .gold-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-gold px-6 py-3 font-bold text-plant-950 transition duration-300 hover:-translate-y-1 hover:brightness-105;
+  }
+
+  .outline-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border-2 border-plant-500 px-6 py-3 font-bold text-white transition duration-300 hover:bg-plant-700;
+  }
+
+  .section-title {
+    @apply text-center font-display text-2xl font-bold text-gold md:text-3xl;
+  }
+
+  .section-subtitle {
+    @apply mt-1 text-center text-xs text-white/80;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .7s ease, transform .7s ease;
+  }
+
+  .reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-glow {
+  background:
+    radial-gradient(circle at 72% 52%, rgba(22, 191, 103, .30), transparent 28%),
+    radial-gradient(circle at 50% 80%, rgba(20, 120, 62, .18), transparent 35%);
+}
+
+.leaf-shape {
+  border-radius: 100% 0 100% 0;
+  transform: rotate(35deg);
+}
+
+.card-bg {
+  background: linear-gradient(135deg, rgba(5, 78, 45, .95), rgba(4, 53, 32, .98));
+}
